@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billfold — the wallet that writes itself</title>
+<meta name="description" content="Automatic expense tracking in any currency. Private by design: no server, no account, your data never leaves your phone.">
+<style>
+  :root { --bg:#f7f8fb; --card:#ffffff; --ink:#15181e; --muted:#5c6470;
+          --accent:#2f6df6; --line:#e5e8ee; --good:#0f9d58; --gold:#ffc13d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1115; --card:#191c22; --ink:#f2f3f5; --muted:#9aa1ab;
+            --accent:#5b8cff; --line:#262a31; --good:#34c98a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 22px 20px 60px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:800; font-size:20px; }
+  .mark { width:34px; height:34px; border-radius:9px; background:var(--accent);
+          display:inline-flex; align-items:center; justify-content:center; }
+  .mark span { display:block; width:18px; height:12px; background:#fff; border-radius:3px; }
+  .hero { text-align:center; padding: 56px 0 8px; }
+  .hero h1 { font-size: clamp(30px, 6vw, 46px); line-height:1.15; margin: 0 0 14px; }
+  .hero p.sub { font-size: 19px; color: var(--muted); max-width: 560px; margin: 0 auto; }
+  .privacy-banner { background: var(--card); border: 1px solid var(--line);
+      border-left: 5px solid var(--good); border-radius: 16px;
+      padding: 24px 26px; margin: 40px auto; max-width: 640px; text-align:left; }
+  .privacy-banner h2 { margin: 0 0 8px; font-size: 21px; display:flex; gap:8px; align-items:center; }
+  .privacy-banner p { margin: 0; font-size: 16.5px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+          gap: 14px; margin: 34px 0; }
+  .f { background: var(--card); border:1px solid var(--line); border-radius:14px; padding: 18px; }
+  .f .e { font-size: 26px; }
+  .f h3 { margin: 8px 0 6px; font-size: 16.5px; }
+  .f p { margin: 0; font-size: 14.5px; color: var(--muted); }
+  .cta { text-align:center; margin: 36px 0 8px; }
+  .cta .btn { display:inline-block; background: var(--accent); color:#fff;
+      font-weight:700; padding: 14px 34px; border-radius: 999px; text-decoration:none; }
+  .cta .note { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line);
+           color: var(--muted); font-size: 14px; display:flex; gap:16px; flex-wrap:wrap; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><span class="mark"><span></span></span>Billfold</div>
+
+  <div class="hero">
+    <h1>The wallet that writes itself.</h1>
+    <p class="sub">Every card payment you make already triggers a notification.
+    Billfold reads it, logs it, and files it — amount, currency, merchant,
+    category. You do nothing.</p>
+  </div>
+
+  <div class="privacy-banner">
+    <h2>🔒 We never see your data.</h2>
+    <p><strong>It never leaves your phone, and we are not interested in
+    it.</strong> Billfold has no server, no accounts, no analytics, no ads —
+    there is nowhere for your data to go. No bank logins, ever.
+    Your money is none of our business.</p>
+  </div>
+
+  <div class="grid">
+    <div class="f"><div class="e">⚡</div><h3>Automatic</h3>
+      <p>Logs card &amp; wallet payments from the alerts your bank already sends. OTPs, chats and promos are ignored.</p></div>
+    <div class="f"><div class="e">🧠</div><h3>Learns your shops</h3>
+      <p>Each merchant asks once. After that, everything files itself into the right category, silently.</p></div>
+    <div class="f"><div class="e">💱</div><h3>Truly multi-currency</h3>
+      <p>See each currency separately and one combined total at live rates. Built for people who live in two currencies.</p></div>
+    <div class="f"><div class="e">📅</div><h3>Payday months</h3>
+      <p>Your month starts when your salary lands — not on the 1st. Budgets and history follow your real pay cycle.</p></div>
+    <div class="f"><div class="e">📤</div><h3>Your data, portable</h3>
+      <p>Export everything to CSV anytime. Delete the app, and your data is gone — because it only ever existed on your phone.</p></div>
+    <div class="f"><div class="e">🚫</div><h3>What we can't do</h3>
+      <p>We can't read your data, sell it, or lose it in a breach. You can't leak what you never collect.</p></div>
+  </div>
+
+  <div class="cta">
+    <a class="btn" href="#">Coming soon to Google Play</a>
+    <div class="note">Android first — iOS later.</div>
+  </div>
+
+  <footer>
+    <span>© 2026 Billfold</span>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="mailto:mohammadhosny70@gmail.com">Contact</a>
+  </footer>
+</div>
+</body>
+</html>
